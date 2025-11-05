@@ -1,4 +1,5 @@
-# E4S Project Community
+# community
+High-level repository to facilitate community engagement
 
 Welcome to the E4S Project community! This repository serves as the focal point for community engagement, discussions, and collaboration.
 
@@ -50,3 +51,10 @@ If you need help:
 - Start a new Q&A discussion if you can't find an answer
 
 We're here to help and look forward to seeing you in the discussions!
+
+## Maintainers
+
+For information about the project maintainers, please see [MAINTAINERS.md](MAINTAINERS.md).
+# E4S Project Community
+
+
